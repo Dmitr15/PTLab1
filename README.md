@@ -13,4 +13,5 @@
 
 Все классы покрыты pytest-тестами, код соответствует PEP8 (pycodestyle), сборка и тестирование автоматизированы через GitHub Actions CI. Проект распространяется под лицензией MIT.
 
-<img width="551" height="665" alt="image" src="https://github.com/user-attachments/assets/71b82870-3657-4e5b-a6d9-4b6cd927b9e4" />
+<img width="553" height="661" alt="image" src="https://github.com/user-attachments/assets/f26eebc3-2d40-4670-b1ac-b8a9d1e32e94" />
+
